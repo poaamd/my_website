@@ -1,4 +1,5 @@
-import Student from "./Student.jsx";
+import Student from "./Students/Student.jsx";
+
 function App() {
   return (
     <div className="container">
